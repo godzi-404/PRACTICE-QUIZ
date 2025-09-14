@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practice Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+  <h1>Practice Quiz</h1>
+
+    <div class="selection">
+      <div class="select-group">
+        <label for="subject">Choose Subject:</label>
+        <select id="subject">
+          <option value="">--Select Subject--</option>
+          <option value="aptitude">Aptitude</option>
+          <option value="dbms">DBMS</option>
+          <option value="dsa">DSA</option>
+        </select>
+      </div>
+      <div class="select-group">
+        <label for="topic">Choose Topic:</label>
+        <select id="topic" disabled>
+          <option value="">--Select Topic--</option>
+        </select>
+      </div>
+      <button id="start" class="start-btn hidden">Start Quiz</button>
+    </div>
+
+    <div class="quiz-box hidden">
+      <div id="question"></div>
+      <div class="options">
+        <button class="option-btn" id="option0"></button>
+        <button class="option-btn" id="option1"></button>
+        <button class="option-btn" id="option2"></button>
+        <button class="option-btn" id="option3"></button>
+      </div>
+      <div class="navigation">
+        <button id="prev">Previous</button>
+        <button id="next">Next</button>
+      </div>
+      <div class="progress"><div id="progress-bar"></div></div>
+    </div>
+
+    <div class="result-box hidden">
+      <div id="confetti"></div>
+      <div id="stars"></div>
+      <h2 id="result-title">🎉 Surprise! 🎉</h2>
+      <h2>Your Score: <span id="score"></span></h2>
+      <div id="result-message"></div>
+      <button id="restart">Restart Quiz</button>
+    </div>
+  </div>
+
+  <div class="insta-badge">
+    <a href="https://instagram.com/khan_sahil_404" target="_blank" class="insta-link">
+  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram" class="insta-icon"> DEVELOPER
+    </a>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
